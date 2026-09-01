@@ -1,0 +1,21 @@
+# Backend
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/venv/
+backend/.venv/
+*.pyc
+
+# Flutter
+mobile/oruro_travel/.dart_tool/
+mobile/oruro_travel/.flutter-plugins
+mobile/oruro_travel/.flutter-plugins-dependencies
+mobile/oruro_travel/build/
+mobile/oruro_travel/.env
+mobile/oruro_travel/android/local.properties
+mobile/oruro_travel/ios/Flutter/Flutter.podspec
+
+# General
+.DS_Store
+*.log

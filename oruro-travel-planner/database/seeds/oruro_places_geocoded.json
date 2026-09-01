@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Parque Nacional Sajama, Bolivia",
+    "lat": -18.1206192,
+    "lng": -68.9326729,
+    "matched_as": "Parque Nacional Sajama, Provincia Sajama, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Salar de Coipasa, Oruro, Bolivia",
+    "lat": -19.3697373,
+    "lng": -68.1713032,
+    "matched_as": "Salar de Coipasa, Provincia Sabaya, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Lago Uru Uru, Oruro, Bolivia",
+    "lat": -18.0981722,
+    "lng": -67.1036228,
+    "matched_as": "Lago Uru Uru, Municipio Machacamarca, Pantaleón Dalence, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Lago Poopó, Oruro, Bolivia",
+    "lat": -18.8050248,
+    "lng": -67.102425,
+    "matched_as": "Lago Poopó, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Arenales de Cochiraya, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Arenales de San Pedro, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Ciudadela de Alcaya, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Cala Cala, Oruro, Bolivia",
+    "lat": -18.0187413,
+    "lng": -66.9261347,
+    "matched_as": "Cala Cala, Municipio Soracachi, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Pumiri Ciudad de Piedra, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Pampa Aullagas, Oruro, Bolivia",
+    "lat": -19.1962117,
+    "lng": -67.0617615,
+    "matched_as": "Pampa Aullagas, Municipio Aullagas, Ladislao Cabrera, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Chullpares de Macaya, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Santa Ana de Chipaya, Oruro, Bolivia",
+    "lat": -19.0409516,
+    "lng": -68.089709,
+    "matched_as": "Iglesia Santa Ana de Chipaya, Camino RN12-Chipaya, Chipaya, Municipio Chipaya, Provincia Sabaya, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Balneario de Obrajes, Oruro, Bolivia",
+    "lat": -17.8263499,
+    "lng": -66.9898215,
+    "matched_as": "Aguas Termales de Obrajes, Camino a Iruma, Iruma, Municipio Soracachi, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Termas de Capachos, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Aguas Termales de Poopó, Bolivia",
+    "lat": -18.5812494,
+    "lng": -66.9322207,
+    "matched_as": "Aguas Termales, RN1: Machacamarquita-Challapata, Central Callapampa, Colcaya, Cabeza, Municipio Pazña, Provincia Poopó, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Santuario de la Virgen del Socavón, Oruro, Bolivia",
+    "lat": -17.9675355,
+    "lng": -67.1189962,
+    "matched_as": "Santuario de La Virgen del Socavón, Calle Adolfo Mier, Distrito 1, Oruro, Municipio Oruro, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Monumento a la Virgen del Socavón, Cerro Santa Bárbara, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  },
+  {
+    "name": "Plaza 10 de Febrero, Oruro, Bolivia",
+    "lat": -17.9695681,
+    "lng": -67.1147287,
+    "matched_as": "Plaza 10 de Febrero, Distrito 1, Oruro, Municipio Oruro, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Faro de Conchupata, Oruro, Bolivia",
+    "lat": -17.9653457,
+    "lng": -67.1130182,
+    "matched_as": "Faro de Conchupata, Calle Montesinos, Distrito 1, Oruro, Municipio Oruro, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Plaza Sebastián Pagador, Oruro, Bolivia",
+    "lat": -17.9513144,
+    "lng": -67.1108456,
+    "matched_as": "Plaza Sebastián Pagador, Distrito 1, Oruro, Municipio Oruro, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Casco del Minero, Oruro, Bolivia",
+    "lat": -17.9268904,
+    "lng": -67.118509,
+    "matched_as": "Casco del Minero, Rotonda del Minero, Distrito 2, Oruro, Municipio Oruro, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Museo Ferroviario, Machacamarca, Oruro, Bolivia",
+    "lat": -18.1760065,
+    "lng": -67.0188889,
+    "matched_as": "Museo Ferroviario Simón Iturri Patiño, Calle Boqueron, Machacamarca, Municipio Machacamarca, Pantaleón Dalence, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Mina San José, Oruro, Bolivia",
+    "lat": -17.949694,
+    "lng": -67.1317656,
+    "matched_as": "Mina San José, Camino a la Mina, Distrito 2, Oruro, Municipio Oruro, Provincia Cercado, Oruro, Bolivia",
+    "status": "ok"
+  },
+  {
+    "name": "Museo Simón I. Patiño, Oruro, Bolivia",
+    "lat": null,
+    "lng": null,
+    "status": "NECESITA_REVISION_MANUAL"
+  }
+]
